@@ -1,0 +1,49 @@
+javaScriptComment: 'lightGray' # Comment
+javaScriptLineComment: 'lightGray' # Comment
+javaScriptCommentTodo: 'lightGray' # Todo
+javaScriptSpecial: '' # Special
+javaScriptStringS: '' # String
+javaScriptStringD: '' # String
+javaScriptCharacter: '' # Character
+javaScriptSpecialCharacter: '' # javaScriptSpecial
+javaScriptNumber: '' # javaScriptValue
+javaScriptConditional: '' # Conditional
+javaScriptRepeat: '' # Repeat
+javaScriptBranch: '' # Conditional
+javaScriptOperator: '' # Operator
+javaScriptType: '' # Type
+javaScriptStatement: '' # Statement
+javaScriptFunction: '' # Function
+javaScriptBraces: 'text' # Function
+javaScriptError: '' # Error
+javaScriptParensError: '' # Error
+javaScriptNull: 'textDark bgDarker' # Keyword
+javaScriptBoolean: '' # Boolean
+javaScriptRegexpString: '' # String
+javaScriptIdentifier: 'violet' # Identifier
+javaScriptLabel: '' # Label
+javaScriptException: '' # Exception
+javaScriptMessage: '' # Keyword
+javaScriptGlobal: '' # Keyword
+javaScriptMember: '' # Keyword
+javaScriptDeprecated: '' # Exception
+javaScriptReserved: 'violet' # Keyword
+javaScriptDebug: '' # Debug
+javaScriptConstant: '' # Label
+# For yajs.vim
+javascriptOpSymbol: 'hotPink'
+javascriptObjectLabel: 'violet'
+javascriptEndColons: 'text'
+javascriptBrackets: 'text'
+javascriptArrowFuncArg: 'text'
+javascriptArrowFunc: 'green'
+javascriptObjectLabelColon: 'hotPink'
+javascriptArrayMethod: 'green'
+javascriptTemplateSB: 'textDark'
+javascriptObjectLiteral: 'green'
+javascriptES6SetMethod: 'green'
+javascriptBOMWindowMethod: 'green'
+javascriptConsoleMethod: 'green'
+javascriptMathStaticMethod: 'green'
+javascriptMathStaticProp: 'violet'
+javascriptDOMStorageProp: 'violet'

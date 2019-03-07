@@ -1,9 +1,9 @@
 " ===============================================================
 " soft-era
-"
+" 
 " URL: https://github.com/soft-aesthetic/soft-era-vim
-" Author: Colors <@animalphase> / Port <@ngscheurich>
-" Last Change: 2018/10/04 22:04
+" Author: Colors &lt;@animalphase&gt; / Port &lt;@ngscheurich&gt;
+" Last Change: 2019/03/07 16:16
 " ===============================================================
 
 set background=light
@@ -92,6 +92,29 @@ hi Debug guifg=#414141 ctermfg=238 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
 hi Underlined guifg=NONE ctermfg=NONE guibg=NONE ctermbg=NONE gui=underline cterm=underline
 hi Error guifg=#ffffff ctermfg=15 guibg=#dd698c ctermbg=168 gui=NONE cterm=NONE
 hi Todo guifg=#db90a7 ctermfg=175 guibg=NONE ctermbg=NONE gui=bold cterm=bold
+hi javaScriptComment guifg=#e9e4e1 ctermfg=254 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javaScriptLineComment guifg=#e9e4e1 ctermfg=254 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javaScriptCommentTodo guifg=#e9e4e1 ctermfg=254 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javaScriptBraces guifg=#c8b3b3 ctermfg=181 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javaScriptNull guifg=#414141 ctermfg=238 guibg=#f2edec ctermbg=255 gui=NONE cterm=NONE
+hi javaScriptIdentifier guifg=#cb8dd7 ctermfg=176 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javaScriptReserved guifg=#cb8dd7 ctermfg=176 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptOpSymbol guifg=#ec57b4 ctermfg=205 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptObjectLabel guifg=#cb8dd7 ctermfg=176 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptEndColons guifg=#c8b3b3 ctermfg=181 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptBrackets guifg=#c8b3b3 ctermfg=181 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptArrowFuncArg guifg=#c8b3b3 ctermfg=181 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptArrowFunc guifg=#25b7b8 ctermfg=37 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptObjectLabelColon guifg=#ec57b4 ctermfg=205 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptArrayMethod guifg=#25b7b8 ctermfg=37 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptTemplateSB guifg=#414141 ctermfg=238 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptObjectLiteral guifg=#25b7b8 ctermfg=37 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptES6SetMethod guifg=#25b7b8 ctermfg=37 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptBOMWindowMethod guifg=#25b7b8 ctermfg=37 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptConsoleMethod guifg=#25b7b8 ctermfg=37 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptMathStaticMethod guifg=#25b7b8 ctermfg=37 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptMathStaticProp guifg=#cb8dd7 ctermfg=176 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
+hi javascriptDOMStorageProp guifg=#cb8dd7 ctermfg=176 guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
 
 
 " ===================================
